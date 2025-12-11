@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <!-- TITLE INPUT -->
+    <EditText
+        android:id="@+id/etTitleEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Judul Task"
+        android:padding="12dp"
+        android:background="@android:color/transparent"
+        android:textSize="16sp"/>
+
+    <!-- DESC INPUT -->
+    <EditText
+        android:id="@+id/etDescEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Deskripsi (opsional)"
+        android:padding="12dp"
+        android:minLines="2"
+        android:background="@android:color/transparent"
+        android:textSize="14sp" />
+
+    <!-- DEADLINE INPUT + ICON CALENDAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="10dp">
+
+        <EditText
+            android:id="@+id/etDeadlineEdit"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Pilih Deadline"
+            android:focusable="false"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:background="@android:color/transparent" />
+
+        <ImageView
+            android:id="@+id/btnPickDateEdit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_calendar"
+            android:contentDescription="calendar" />
+    </LinearLayout>
+
+    <!-- BUTTON ACTION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:paddingTop="20dp">
+
+        <TextView
+            android:id="@+id/btnCancelEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Batal"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:textColor="#888888" />
+
+        <TextView
+            android:id="@+id/btnSaveEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:textColor="#2196F3" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "845657674918",
+    "firebase_url": "https://to-do-list-e9951-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "to-do-list-e9951",
+    "storage_bucket": "to-do-list-e9951.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845657674918:android:913ec149e9975c0825d067",
+        "android_client_info": {
+          "package_name": "com.ihza.todolist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7Ha1yH1EL5PEo3QrAAad5RLJ3i3TUQ1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
